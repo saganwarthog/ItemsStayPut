@@ -1,0 +1,7 @@
+{
+    "name": "ItemsStayPut",
+    "version_number": "0.2.1",
+    "website_url": "https://github.com/saganwarthog/ItemsStayPut",
+    "description": "Items on ship furniture stay where you left them when a save loads.",
+    "dependencies": [ "BepInEx-BepInExPack-5.4.2305" ]
+}
