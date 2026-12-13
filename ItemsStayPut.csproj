@@ -4,7 +4,7 @@
     <AssemblyName>ItemsStayPut</AssemblyName>
     <RootNamespace>ItemsStayPut</RootNamespace>
     <LangVersion>latest</LangVersion>
-    <Version>0.2.1</Version>
+    <Version>0.2.2</Version>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <DebugType>none</DebugType>
     <NoWarn>$(NoWarn);CS0618</NoWarn>

@@ -22,7 +22,7 @@ Needs only BepInEx. Works in the base game and with any furniture mod.
 [General]
 Enabled = true
 SpawnWindowSeconds = 3   # how long after an item appears it counts as loading
-LiftOutOfFloor = true    # raise items saved partly inside the floor
+LiftOutOfFloor = true    # raise items saved partly inside a floor, table or shelf
 ```
 
 ## Building
